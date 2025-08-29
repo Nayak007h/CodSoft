@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">MyPortfolio</div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span id="typed"></span></h1>
+      <p>Creative Developer passionate about building modern web applications.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+    <div class="hero-img">
+      <img src="Images/profile.jpg" alt="Profile">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am an undergraduate student at Sreenidhi Institute of Science and Technology, currently in my 3rd year pursuing a B.Tech in Computer Science and Engineering (IoT). I have a strong interest in the frontend development sector and enjoy building modern, responsive web applications. My skills include HTML, CSS, and JavaScript, which I actively use to design and develop clean, user-friendly projects. I am passionate about learning, problem-solving, and improving my technical expertise to grow as a future full-stack developer.</p>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A simple yet functional calculator built with HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Landing Page Website</h3>
+        <p>A responsive landing page showcasing modern UI/UX design principles.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Webpage</h3>
+        <p>The portfolio website you are viewing now, created to highlight my skills.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <ul>
+      <li>Hackathons: Smart India Hackathon, AI Hackday</li>
+      <li>Clubs: CSAC, Sports, and SDC Club</li>
+      <li>Certification: C Programming(Code Tantra)</li>
+      <li>Skills: Teamwork, Leadership, Problem-solving</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p><a href="mailto:badhyanaik6@gmail.com"><i class="fas fa-envelope"></i></a> badhyanaik6@gmail.com</p>
+      <p><a href="tel:+917670835319"><i class="fas fa-phone"></i></a> +91 7670835319</p>
+      <p><a href="https://github.com/Nayak007h" target="_blank"><i class="fab fa-github"></i></a> GitHub</p>
+      <p><a href="https://www.linkedin.com/in/badhya-naik-4923212ba/" target="_blank"><i class="fab fa-linkedin"></i></a> LinkedIn</p>
+    </div>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Resume Download -->
+  <div class="resume-download">
+    <a href="assets/resume.pdf" download class="btn">Download Resume</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyPortfolio. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</body>
+</html>
